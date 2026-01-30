@@ -7,8 +7,7 @@ This project is a web-based application for predicting diseases based on user-re
 To run this project locally, follow these steps:
 
 1. **Clone the repository:**
-    ```bash
-    git clone https://github.com/yourusername/disease-prediction.git
+    ```download the folder
     cd disease-prediction
     ```
 
